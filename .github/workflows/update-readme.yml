@@ -1,0 +1,51 @@
+name: Update release info
+
+on:
+  release:
+    types: [published, edited, deleted]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/scripts/update_readme.py
+      - .github/workflows/update-readme.yml
+
+# Default to read-only. The updater job receives write access only because it
+# commits the generated README release block.
+permissions:
+  contents: read
+
+concurrency:
+  group: update-release-readme
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: true
+
+      - name: Refresh README release information
+        run: python3 .github/scripts/update_readme.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Commit only the generated README change
+        run: |
+          git add -- README.md
+          if git diff --cached --quiet; then
+            echo "README is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update release info"
+          git push origin HEAD
