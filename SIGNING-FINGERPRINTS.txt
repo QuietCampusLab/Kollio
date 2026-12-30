@@ -1,10 +1,8 @@
 KOLLIO — ANDROID SIGNING-CERTIFICATE FINGERPRINTS
 ==================================================
 
-These fingerprints identify the Android signing certificate, not an individual APK file.
-They were obtained with `apksigner verify --print-certs` from the newly rebuilt
-KOLLIO v1.0.0 and KOLLIO v1.0.1 APKs. All three values matched in both APKs.
-The certificate subject and signer metadata are intentionally not published.
+These values identify the certificate that signs the official KOLLIO v1.0.0
+and v1.0.1 APKs. They are not APK file checksums.
 
 Certificate MD5:
 a7aa33e48d0b8921aa267b9d2281da71
@@ -17,9 +15,3 @@ Certificate SHA-256:
 
 Verify an APK with Android SDK Build Tools:
 apksigner verify --print-certs "KOLLIO.v1.0.1.apk"
-
-The earlier APK builds used a different signing certificate. Test update
-compatibility before replacing existing public release assets.
-
-Keep the signing keystore (.jks/.keystore) and all passwords private and backed up.
-Never upload the private keystore or its passwords to GitHub.

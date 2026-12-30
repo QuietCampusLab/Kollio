@@ -1,13 +1,1 @@
-KOLLIO v1.0.0 — APK CHECKSUM REFERENCE
-=====================================
-
-APK file SHA-256 (from the VirusTotal file-report identifier):
-FCA3E297985EA58208B4CFD1498467809A923167DAA6043EAF2E32CBC83A4946
-
-VirusTotal report:
-https://www.virustotal.com/gui/file/fca3e297985ea58208b4cfd1498467809a923167daa6043eaf2e32cbc83a4946?nocache=1
-
-This is an APK-file SHA-256, not a signing-certificate fingerprint.
-Recalculate SHA-256 from the exact APK downloaded from GitHub and compare it
-before installation or distribution. The MD5 and SHA-1 hashes of this rebuilt
-APK were not supplied and are intentionally omitted; do not reuse old-build hashes.
+fca3e297985ea58208b4cfd1498467809a923167daa6043eaf2e32cbc83a4946  KOLLIO.v1.0.0.apk
