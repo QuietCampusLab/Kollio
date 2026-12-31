@@ -13,7 +13,7 @@
 
 <!--RELEASE:START-->
 <p align="center">
-  <a href="https://github.com/QuietCampusLab/Kollio/releases/download/v1.0.2/KOLLIO-v1.0.2.apk"><img src="https://img.shields.io/badge/Download-v1.0.2-2563EB?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Download KOLLIO v1.0.2 APK"></a>
+  <a href="https://github.com/QuietCampusLab/Kollio/releases/download/v1.0.2/KOLLIO.v1.0.2.apk"><img src="https://img.shields.io/badge/Download-v1.0.2-2563EB?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Download KOLLIO v1.0.2 APK"></a>
   <a href="https://github.com/QuietCampusLab/Kollio/releases/tag/v1.0.2"><img src="https://img.shields.io/badge/Release-Notes-334155?style=for-the-badge" alt="Release notes"></a>
   <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security-Verify-0F766E?style=for-the-badge" alt="Verify download and signing certificate"></a>
 </p>
@@ -24,7 +24,6 @@
 
 | Version | Released | Size | Downloads | APK |
 | --- | --- | --- | ---: | --- |
-| [v1.0.2](https://github.com/QuietCampusLab/Kollio/releases/tag/v1.0.2) (latest) | 2026-12-31 | 6.6 MB | 0 | [Download](https://github.com/QuietCampusLab/Kollio/releases/download/v1.0.2/KOLLIO-v1.0.2.apk) |
 | [v1.0.2](https://github.com/QuietCampusLab/Kollio/releases/tag/v1.0.2) (latest) | 2026-12-31 | 6.6 MB | 0 | [Download](https://github.com/QuietCampusLab/Kollio/releases/download/v1.0.2/KOLLIO.v1.0.2.apk) |
 | [v1.0.1](https://github.com/QuietCampusLab/Kollio/releases/tag/v1.0.1) | 2026-12-29 | 2.4 MB | 30 | [Download](https://github.com/QuietCampusLab/Kollio/releases/download/v1.0.1/KOLLIO.v1.0.1.apk) |
 | [v1.0.0](https://github.com/QuietCampusLab/Kollio/releases/tag/v1.0.0) | 2026-12-29 | 2.4 MB | 4 | [Download](https://github.com/QuietCampusLab/Kollio/releases/download/v1.0.0/KOLLIO.v1.0.0.apk) |
