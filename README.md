@@ -24,11 +24,11 @@
 
 | Version | Released | Size | Downloads | APK |
 | --- | --- | --- | ---: | --- |
-| [v1.0.2](https://github.com/QuietCampusLab/Kollio/releases/tag/v1.0.2) (latest) | 2026-12-31 | 6.6 MB | 5 | [Download](https://github.com/QuietCampusLab/Kollio/releases/download/v1.0.2/KOLLIO-v1.0.2.apk) |
+| [v1.0.2](https://github.com/QuietCampusLab/Kollio/releases/tag/v1.0.2) (latest) | 2026-12-31 | 6.6 MB | 6 | [Download](https://github.com/QuietCampusLab/Kollio/releases/download/v1.0.2/KOLLIO-v1.0.2.apk) |
 | [v1.0.1](https://github.com/QuietCampusLab/Kollio/releases/tag/v1.0.1) | 2026-12-29 | 2.4 MB | 30 | [Download](https://github.com/QuietCampusLab/Kollio/releases/download/v1.0.1/KOLLIO.v1.0.1.apk) |
 | [v1.0.0](https://github.com/QuietCampusLab/Kollio/releases/tag/v1.0.0) | 2026-12-29 | 2.4 MB | 4 | [Download](https://github.com/QuietCampusLab/Kollio/releases/download/v1.0.0/KOLLIO.v1.0.0.apk) |
 
-**Total downloads: 39** · This table refreshes automatically about every six hours.
+**Total downloads: 40** · This table refreshes automatically about every six hours.
 <!--RELEASE:END-->
 
 > **Unofficial student project.** KOLLIO is independent and is not affiliated with, endorsed by, sponsored by, or connected to Chandigarh University or CUIMS. University names and marks belong to their respective owners.
